@@ -1,0 +1,25 @@
+month,airport,passengers,international,domestic,movements,temperature_c,precipitation_mm,year,season,passengers_per_mm,weather_source
+2023-01,MIA,4562511,2049414,2513097,40432,22.3,1.0,2023,Seca,4562511.0,JMA ClimatView · observaciones mensuales
+2023-02,MIA,4118078,1790128,2327950,37522,24.4,145.0,2023,Seca,28400.54,JMA ClimatView · observaciones mensuales
+2023-03,MIA,4667212,2008801,2658411,40888,25.0,114.0,2023,Seca,40940.46,JMA ClimatView · observaciones mensuales
+2023-04,MIA,4280911,1834910,2446001,38653,26.3,253.0,2023,Seca,16920.6,JMA ClimatView · observaciones mensuales
+2023-05,MIA,4300330,1821916,2478414,38609,27.3,150.0,2023,Lluviosa,28668.87,JMA ClimatView · observaciones mensuales
+2023-06,MIA,4259908,1907162,2352746,36059,28.7,200.0,2023,Lluviosa,21299.54,JMA ClimatView · observaciones mensuales
+2023-07,MIA,4599342,2127448,2471894,37516,30.3,189.0,2023,Lluviosa,24335.14,JMA ClimatView · observaciones mensuales
+2023-08,MIA,4354887,2022694,2332193,37145,30.3,260.0,2023,Lluviosa,16749.57,JMA ClimatView · observaciones mensuales
+2023-09,MIA,3721104,1683621,2037483,33278,29.3,324.0,2023,Lluviosa,11484.89,JMA ClimatView · observaciones mensuales
+2023-10,MIA,4080041,1798603,2281438,36300,27.8,147.0,2023,Lluviosa,27755.38,JMA ClimatView · observaciones mensuales
+2023-11,MIA,4409825,1950511,2459314,39374,25.5,238.0,2023,Seca,18528.68,JMA ClimatView · observaciones mensuales
+2023-12,MIA,4986785,2217818,2768967,43678,21.8,98.0,2023,Seca,50885.56,JMA ClimatView · observaciones mensuales
+2024-01,MIA,5035404,2267482,2767922,44241,21.6,23.0,2024,Seca,218930.61,JMA ClimatView · observaciones mensuales
+2024-02,MIA,4659933,2031390,2628543,42096,20.5,77.0,2024,Seca,60518.61,JMA ClimatView · observaciones mensuales
+2024-03,MIA,5204849,2253196,2951653,44490,24.3,121.0,2024,Seca,43015.28,JMA ClimatView · observaciones mensuales
+2024-04,MIA,4664806,2013729,2651077,41883,24.6,71.0,2024,Seca,65701.49,JMA ClimatView · observaciones mensuales
+2024-05,MIA,4784973,2079688,2705285,41295,28.7,107.0,2024,Lluviosa,44719.37,JMA ClimatView · observaciones mensuales
+2024-06,MIA,4570642,2135214,2435428,37547,28.4,441.0,2024,Lluviosa,10364.27,JMA ClimatView · observaciones mensuales
+2024-07,MIA,4920287,2316230,2604057,38858,29.8,138.0,2024,Lluviosa,35654.25,JMA ClimatView · observaciones mensuales
+2024-08,MIA,4589478,2188698,2400780,37279,29.4,326.0,2024,Lluviosa,14078.15,JMA ClimatView · observaciones mensuales
+2024-09,MIA,3795959,1696663,2099296,33209,29.3,232.0,2024,Lluviosa,16361.89,JMA ClimatView · observaciones mensuales
+2024-10,MIA,4094636,1824256,2270380,36653,26.8,191.0,2024,Lluviosa,21437.88,JMA ClimatView · observaciones mensuales
+2024-11,MIA,4445042,1989537,2455505,39911,24.9,12.0,2024,Seca,370420.17,JMA ClimatView · observaciones mensuales
+2024-12,MIA,5160557,2368252,2792305,45239,22.1,30.0,2024,Seca,172018.57,JMA ClimatView · observaciones mensuales

@@ -1,0 +1,34 @@
+Grand Theft Auto VI  - Pointer
+==============================
+
+Author: Cursors-4U.com
+
+License: CC BY-NC 4.0
+  https://creativecommons.org/licenses/by-nc/4.0/
+  The full terms are in LICENSE.txt.
+
+Notes:
+Roll the windows down, it's sunset in Vice City. This tribute set takes everything we love about the GTA 6 look (the blazing purple-and-orange sky, the bold logo outlines, the palm trees) and puts it right under your mouse. Your arrow comes with its own swaying palm, background tasks bring out the police lights, and every pointer glows like the Strip after dark. Pure fan love, ready to install.
+
+Included is also 8 different style pointers with the same swaying palm tree.  I wanted to test what other styles, we could try in the C4U editor, that could give a different feeling.
+
+Palm tree artwork is by https://openclipart.org/artist/newt  Animation was done in the C4U editor
+
+This animated cursor includes 3 files with multiple sizes.
+Some files contain multiple sizes for automatic Windows DPI scaling.
+Choose the file that best fits your display.
+
+Files included:
+  - Grand Theft Auto VI Cursor Set - gta-6-normal_32-48-64.ani
+  - Grand Theft Auto VI Cursor Set - gta-6-normal_72-96-128.ani
+  - Grand Theft Auto VI Cursor Set - gta-6-normal_256.ani
+
+Installation:
+  1. Copy the cursor file to a folder (e.g., C:\Windows\Cursors\)
+  2. Open Control Panel > Mouse > Pointers
+  3. Click 'Browse' to select the cursor file
+
+Downloaded from Cursors-4U.com
+https://www.cursors-4u.com
+
+Adaptacion VCI: frame original de 32px para normal; hover adaptado del frame de 128px, brillo cian, escalado a 32px.

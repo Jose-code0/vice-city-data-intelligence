@@ -1,0 +1,11 @@
+VICE CITY // DATA INTELLIGENCE
+==============================
+
+1. Extrae TODOS los archivos del ZIP.
+2. Doble clic en VISOR_OFFLINE.bat para ver la experiencia, incluso sin Python.
+3. Para activar SQL + API + ETL: instala Python 3.11-3.13 x64 si hace falta y ejecuta INSTALAR.bat (internet requerido una vez).
+4. En la aplicación: Pipeline ETL > EJECUTAR API REAL. Espera confirmación de éxito; se guardará la caché.
+5. Para trasladar sin instalar Python en la laptop: CREAR_PORTABLE.bat en la PC con internet, luego copia todo el directorio excepto .venv, incluyendo runtime.
+6. Lee README.md, docs/VALIDACION.md y docs/DECLARACION_IA.md antes de entregar.
+
+IMPORTANTE: la versión inicial usa observaciones reales JMA, no datos inventados ni una respuesta de Open-Meteo. La consulta API real debe comprobarse en tu PC. El ZIP contiene multimedia aportada por ti para uso local; no publiques sin permiso. No se ha subido nada a GitHub.
