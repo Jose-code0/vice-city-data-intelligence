@@ -7,8 +7,8 @@
 - Los valores anuales de pasajeros coinciden con los informes de cierre de MIA. Datos meteorológicos iniciales transcritos de JMA ClimatView. No se generaron registros de producción artificiales.
 
 ## Pendiente en el equipo del estudiante
-1. Ejecutar INSTALAR.bat (Windows) y verificar la aplicación completa con navegador local.
-2. Pulsar EJECUTAR API REAL desde Pipeline ETL con internet: confirmar éxito, 24 meses, fuente Open-Meteo ERA5 y presencia de `data/weather_cache.json`. La red del entorno de creación no permitió resolver el dominio de la API.
+1. Ejecutar INSTALAR_CORREGIDO.bat (Windows) y verificar la aplicación completa con navegador local.
+2. Pulsar EJECUTAR API REAL desde Pipeline ETL con internet: confirmar éxito, 24 meses, fuente Open-Meteo ERA5 y presencia de `data/weather_cache.json`. La red del entorno de creación no permitió resolver el dominio de la API. El repositorio ya incluye un caché del 2026-12-06 (UTC); falta confirmar los demás puntos.
 3. Repetir REPROCESAR CACHÉ API sin internet; comprobar que siguen siendo 24 meses.
 4. Crear runtime portátil con CREAR_PORTABLE.bat, copiar carpeta a laptop y ejecutar INICIAR.bat. El runtime Windows no está incluido ni verificado aquí.
 5. Revisar volumen percibido, sincronía de audio y rendimiento en laptop, y confirmar la compatibilidad del visor Streamlit opcional, que no se ejecutó en el entorno de creación.
