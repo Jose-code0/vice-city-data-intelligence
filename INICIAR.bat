@@ -12,5 +12,5 @@ if exist ".venv\Scripts\python.exe" (
   exit /b
 )
 echo VCI: no se encontro el entorno Python local.
-echo Ejecuta INSTALAR.bat para habilitar el ETL, o abre VISOR_OFFLINE.bat.
+echo Ejecuta INSTALAR_CORREGIDO.bat para habilitar el ETL, o abre VISOR_OFFLINE.bat.
 pause
